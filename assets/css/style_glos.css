@@ -1507,3 +1507,126 @@ html body .year-header h2 {
 main#main-content {
     padding-top: calc(var(--header-height) + 1rem);
 }
+
+/* Phone screens (600px and narrower): larger body text and nav labels for easier reading.
+   "html body" prefix outranks Bootstrap and earlier page rules. */
+@media screen and (max-width: 600px) {
+    html body {
+        font-size: 20px;
+    }
+
+    html body .nav__logo {
+        font-size: 24px;
+    }
+
+    html body .nav__toggle .nav__menu-label {
+        font-size: 22px;
+    }
+
+    html body .dropdown__link {
+        font-size: 22px;
+    }
+}
+
+/* Phone (600px and narrower): calendar and newsletter pages become plain bulleted lists of links.
+   Calendar: each month is a bold label, each event is a bullet. Newsletters: each year is a label,
+   every newsletter is a bullet, and all lists stay open (no accordion). */
+@media screen and (max-width: 600px) {
+    html body .calendar-container,
+    html body .calendar-row {
+        display: block;
+    }
+
+    html body .month-container {
+        display: block;
+        background: none;
+        border: 0;
+        box-shadow: none;
+        margin: 0 0 1.25rem;
+        padding: 0;
+        width: auto;
+    }
+
+    html body .month {
+        background: none;
+        color: var(--main-color);
+        font-size: 22px;
+        font-weight: 700;
+        padding: 0;
+        margin-bottom: 0.25rem;
+        text-align: left;
+    }
+
+    html body .events-container {
+        display: block;
+        padding: 0;
+    }
+
+    html body .cal-event {
+        display: list-item;
+        list-style: disc outside;
+        margin: 0 0 0.35rem 1.5rem;
+        padding: 0;
+        background: none;
+        border: 0;
+        font-size: 20px;
+    }
+
+    html body .cal-event .date {
+        display: inline;
+        font-weight: 700;
+        margin-right: 0.4em;
+    }
+
+    html body .cal-event .description {
+        display: inline;
+    }
+
+    html body.news-page .year-section {
+        background: none;
+        border: 0;
+        border-radius: 0;
+        box-shadow: none;
+        margin: 0 0 1.25rem;
+        padding: 0;
+    }
+
+    html body.news-page .year-header {
+        background: none;
+        padding: 0;
+        margin: 0 0 0.25rem;
+        cursor: default;
+    }
+
+    html body.news-page .year-header h2 {
+        color: var(--main-color);
+        font-size: 22px;
+        font-weight: 700;
+    }
+
+    html body.news-page .year-indicator {
+        display: none;
+    }
+
+    html body.news-page .year-content {
+        max-height: none !important;
+        overflow: visible;
+        height: auto;
+        padding: 0;
+    }
+
+    html body.news-page .year-content p {
+        display: none;
+    }
+
+    html body.news-page .year-content ul {
+        list-style: disc outside;
+        margin: 0 0 0.5rem 1.5rem;
+        padding: 0;
+    }
+
+    html body.news-page .year-content li {
+        display: list-item;
+        margin-bottom: 0.35rem;
+    }
+}
