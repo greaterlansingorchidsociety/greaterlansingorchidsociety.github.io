@@ -1516,11 +1516,13 @@ main#main-content {
     }
 
     html body .nav__logo {
-        font-size: 24px;
+        font-size: 26px;
+        font-weight: 700;
     }
 
     html body .nav__toggle .nav__menu-label {
-        font-size: 22px;
+        font-size: 24px;
+        font-weight: 700;
     }
 
     html body .dropdown__link {
