@@ -145,6 +145,25 @@ const showMenu = (toggleId, navId) => {
 
 showMenu('nav-toggle', 'nav-menu');
 
+/*=============== EVENTS DROPDOWN: OPEN ON CLICK OR KEYBOARD ===============*/
+document.querySelectorAll('.dropdown__item > .nav__link').forEach(function (trigger) {
+    trigger.setAttribute('role', 'button');
+    trigger.setAttribute('tabindex', '0');
+    trigger.setAttribute('aria-expanded', 'false');
+    const toggleDropdown = function () {
+        const item = trigger.parentElement;
+        const open = item.classList.toggle('active');
+        trigger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    };
+    trigger.addEventListener('click', toggleDropdown);
+    trigger.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            toggleDropdown();
+        }
+    });
+});
+
 /*=============== YEAR HEADER TOGGLE ===============*/
 document.addEventListener('DOMContentLoaded', function () {
     console.log("DOM loaded, initializing slideshow...");
@@ -164,7 +183,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 content.classList.toggle('active-content');
                 const indicator = this.querySelector('.year-indicator');
                 if (indicator) {
-                    indicator.textContent = content.classList.contains('active-content') ? '-' : '+';
+                    indicator.textContent = content.classList.contains('active-content') ? 'Hide' : 'Show';
                 }
             }
         });
