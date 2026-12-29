@@ -30,12 +30,12 @@
     --body-color: hsl(0, 0%, 100%);
     --z-tooltip: 10;
     --z-fixed: 100;
-    --dropdown-color: #c7005a;
-    --dropdown-color-hover: #6f0b39;
+    --dropdown-color: #341A73;
+    --dropdown-color-hover: #5B3AA8;
 }
 
 a {
-    color: #8C0F48;
+    color: #341A73;
     transition: color .3s;
     text-decoration: none
 }
@@ -97,15 +97,15 @@ ul {
     top: 0;
     left: 0;
     width: 100%;
-    background-color: #3d0a52;
+    background-color: #341A73;
     opacity: 1;
     box-shadow: 0 2px 16px rgba(14, 20, 32, 0.3);
 }
 
 /* Navigation overrides */
 :root {
-    --dropdown-color: #8C0F48;
-    --dropdown-color-hover: #6f0b39;
+    --dropdown-color: #341A73;
+    --dropdown-color-hover: #5B3AA8;
 }
 
 /* Keep the fixed navigation below device safe areas so it is fully visible. */
@@ -743,7 +743,7 @@ td {
 }
 
 thead th {
-    background-color: #270340;
+    background-color: #341A73;
     color: #fff;
     font-weight: 600;
 }
@@ -1017,7 +1017,7 @@ tbody tr:nth-child(even) {
 .gallery-title {
     text-align: center;
     margin-bottom: 30px;
-    color: #2c3e50;
+    color: #341A73;
     font-size: 2rem;
     font-weight: 600;
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
@@ -1071,7 +1071,7 @@ tbody tr:nth-child(even) {
 .orchidist-card:hover {
     transform: translateY(-8px);
     box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
-    border-color: #6c5ce7;
+    border-color: #341A73;
 }
 
 .orchidist-photo {
@@ -1082,7 +1082,7 @@ tbody tr:nth-child(even) {
     align-items: center;
     justify-content: center;
     font-size: 3em;
-    color: #666;
+    color: #341A73;
     position: relative;
     overflow: hidden;
 }
@@ -1123,13 +1123,13 @@ tbody tr:nth-child(even) {
 .orchidist-name {
     font-weight: 700;
     font-size: 1.1em;
-    color: #2c3e50;
+    color: #341A73;
     margin-bottom: 8px;
     line-height: 1.3;
 }
 
 .orchidist-year {
-    color: #6c5ce7;
+    color: #341A73;
     font-weight: 600;
     font-size: 0.95em;
 }
@@ -1289,7 +1289,7 @@ tbody tr:nth-child(even) {
 
 .description {
     font-size: inherit;
-    color: #282727;
+    color: #341A73;
 }
 
 /* UTILITIES */
@@ -1323,9 +1323,9 @@ tbody tr:nth-child(even) {
     padding: 15px;
     background: rgba(108, 92, 231, 0.1);
     border-radius: 8px;
-    color: #6c5ce7;
+    color: #341A73;
     font-style: italic;
-    border-left: 4px solid #6c5ce7;
+    border-left: 4px solid #341A73;
     font-size: 16px;
 }
 
