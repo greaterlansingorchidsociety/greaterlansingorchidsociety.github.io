@@ -1410,3 +1410,67 @@ main a:hover {
     font-weight: 600;
     vertical-align: middle;
 }
+
+/* ===== Footer: full page width, smaller, Facebook icon on the text line ===== */
+html {
+    overflow-x: hidden;
+}
+
+.footer {
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+    margin-right: calc(50% - 50vw);
+    margin-top: 1.5rem;
+    padding: 0.75rem 0;
+}
+
+.footer-container {
+    max-width: none;
+    width: 100%;
+    padding: 0 1.5rem;
+}
+
+.footer-bottom {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 0.25rem 1.5rem;
+    width: 100%;
+    margin-top: 0;
+    padding-top: 0;
+    border-top: none;
+    text-align: center;
+    font-size: 14px;
+}
+
+@media screen and (max-width: 768px) {
+    .footer-bottom { font-size: 15px; }
+}
+
+@media screen and (max-width: 480px) {
+    .footer-bottom { font-size: 16px; }
+}
+
+.footer-bottom p {
+    margin: 0;
+    line-height: 1.4;
+}
+
+.footer-bottom .social-icons {
+    margin: 0 0 0 auto;
+    gap: 0;
+}
+
+.footer-bottom .social-icons a {
+    width: 34px;
+    height: 34px;
+    font-size: 1rem;
+}
+
+@media screen and (max-width: 480px) {
+    .footer-bottom .social-icons a {
+        width: 40px;
+        height: 40px;
+    }
+}
