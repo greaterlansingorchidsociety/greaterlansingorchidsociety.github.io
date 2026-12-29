@@ -1,4 +1,4 @@
-@import url(https://fonts.googleapis.com/css2?family=Agu+Display&family=Sedan:wght@400;600&display=swap);
+@import url(https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap);
 
 /* KEYFRAME ROTATING IMAGES */
 @keyframes fade {
@@ -19,9 +19,9 @@
     --main-color: #341A73;
     --main-color-light: hsl(271, 96%, 91%);
     --main-color-lighten: hsl(313, 92%, 95%);
-    --body-font: 'Agu Display', sans-serif;
-    --alternative-font: 'Sedan', sans-serif;
-    --normal-font-size: 1rem;
+    --body-font: Arial, Helvetica, sans-serif;
+    --display-font: 'Merriweather', Georgia, serif;
+        --normal-font-size: 1rem;
     --font-regular: 600;
     --font-semi-bold: 800;
     /* rem is 10px here (Bootstrap sets the root size), so 5.5rem = 55px, tall enough for the 50px logo */
@@ -834,10 +834,7 @@ tbody tr:nth-child(even) {
     }
 }
 
-/* Individual newsletter links use Arial */
-.news-page .year-content a {
-    font-family: Arial, Helvetica, sans-serif;
-}
+/* Newsletter links use the body font */
 
 /* Newsletter archive on phones: smaller heading, tighter year bars, larger PDF tap targets */
 @media screen and (max-width: 600px) {
@@ -1473,4 +1470,12 @@ html {
         width: 40px;
         height: 40px;
     }
+}
+
+/* ===== Fonts: readable sans-serif for text, decorative face for headings only ===== */
+/* body prefix: Bootstrap's h1-h3 rule (loaded later) would otherwise reset this to inherit */
+body h1,
+body h2,
+body h3 {
+    font-family: var(--display-font);
 }
