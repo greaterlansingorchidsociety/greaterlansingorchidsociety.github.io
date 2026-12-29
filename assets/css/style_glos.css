@@ -485,6 +485,38 @@ ul {
     }
 }
 
+/* Desktop nav: put every menu item on one shared centre line.
+   Each item is a flex box filling the header height, so text is vertically
+   centred even when the link is a block element or wraps. */
+@media screen and (min-width: 1119px) {
+    .nav__list > li {
+        display: flex;
+        align-items: center;
+        height: 100%;
+    }
+
+    .nav__list > li > .nav__link {
+        display: inline-flex;
+        align-items: center;
+        height: 100%;
+        white-space: nowrap;
+    }
+
+    .nav__menu {
+        overflow: visible;
+    }
+
+    .dropdown__item {
+        position: relative;
+    }
+
+    .dropdown__menu {
+        top: 100%;
+        left: 0;
+        min-width: 100%;
+    }
+}
+
 .main-bod {
     max-width: 1200px;
     margin: 0 auto;
