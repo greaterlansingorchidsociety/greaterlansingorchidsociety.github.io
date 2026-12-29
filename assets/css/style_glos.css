@@ -1275,7 +1275,7 @@ tbody tr:nth-child(even) {
 .cal-event {
     padding: 10px;
     margin-bottom: 10px;
-    background-color: #FFD3F0;
+    background-color: #FFFFFF;
     border-left: 4px solid var(--main-color-light);
     border-radius: 4px;
 }
