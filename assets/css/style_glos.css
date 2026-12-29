@@ -1502,3 +1502,8 @@ html body .time-line h2 {
 html body .year-header h2 {
     font-size: 18px !important;
 }
+
+/* Keep page content below the fixed header so headings are not hidden under it */
+main#main-content {
+    padding-top: calc(var(--header-height) + 1rem);
+}
