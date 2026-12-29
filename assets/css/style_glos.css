@@ -16,7 +16,7 @@
 }
 
 :root {
-    --main-color: hsla(275, 91%, 13%, 1);
+    --main-color: #341A73;
     --main-color-light: hsl(271, 96%, 91%);
     --main-color-lighten: hsl(313, 92%, 95%);
     --body-font: 'Agu Display', sans-serif;
