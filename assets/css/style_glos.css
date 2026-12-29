@@ -26,7 +26,7 @@
     --font-semi-bold: 800;
     /* rem is 10px here (Bootstrap sets the root size), so 5.5rem = 55px, tall enough for the 50px logo */
     --header-height: 5.5rem;
-    --white-color: #fff;
+    --white-color: #FFD3F0;
     --body-color: hsl(0, 0%, 100%);
     --z-tooltip: 10;
     --z-fixed: 100;
@@ -41,7 +41,7 @@ a {
 }
 
 a:hover {
-    color: #df04f7;
+    color: #1E0E4A;
     text-decoration: underline
 }
 
@@ -149,14 +149,14 @@ ul {
 
 .dropdown__link {
     background-color: var(--dropdown-color);
-    color: #fff;
+    color: #FFFFFF;
     border-bottom-color: rgba(255, 255, 255, 0.2);
 }
 
 .dropdown__link:hover,
 .dropdown__item:hover .dropdown__link {
     background-color: var(--dropdown-color-hover);
-    color: #fff;
+    color: #FFFFFF;
 }
 
 @media screen and (min-width: 1119px) {
@@ -199,7 +199,7 @@ ul {
 .nav__logo {
     display: inline-flex;
     align-items: center;
-    color: var(--white-color);
+    color: #FFFFFF;
     font-weight: 600;
     font-size: 18px;
     white-space: nowrap;
@@ -248,7 +248,7 @@ ul {
 .nav__burger,
 .nav__close {
     position: absolute;
-    color: var(--white-color);
+    color: #FFFFFF;
     font-size: 1.8rem;
     cursor: pointer;
     transition: opacity .3s, transform .4s;
@@ -328,7 +328,7 @@ ul {
 
 .nav__link {
     display: block;
-    color: #fff;
+    color: #FFFFFF;
     background-color: var(--main-color);
     font-weight: 600;
     padding: 1.2rem 1.5rem;
@@ -397,7 +397,7 @@ ul {
 .dropdown__link {
     display: block;
     background-color: rgba(255, 255, 255, 0.15);
-    color: #fff;
+    color: #FFFFFF;
     padding: 1rem 2rem;
     font-size: 22px;
     font-weight: 600;
@@ -628,7 +628,7 @@ ul {
     width: auto;
     margin-top: -22px;
     padding: 14px;
-    color: #fff;
+    color: #FFFFFF;
     font-weight: 700;
     font-size: 18px;
     transition: 0.6s ease;
@@ -665,7 +665,7 @@ ul {
     height: 16px;
     width: 16px;
     margin: 0 5px;
-    background-color: #bbb;
+    background-color: #FFD3F0;
     border-radius: 50%;
     display: inline-block;
     transition: background-color 0.6s ease;
@@ -682,7 +682,7 @@ ul {
 
 .dot.active,
 .dot:hover {
-    background-color: #cc8fc8;
+    background-color: #FFD3F0;
 }
 
 .dots-container {
@@ -730,7 +730,7 @@ table {
 
 th,
 td {
-    border: 1px solid #ccc;
+    border: 1px solid #FFD3F0;
     padding: 0.8rem 1rem;
     text-align: left;
     vertical-align: top;
@@ -744,19 +744,19 @@ td {
 
 thead th {
     background-color: #341A73;
-    color: #fff;
+    color: #FFFFFF;
     font-weight: 600;
 }
 
 tbody tr:nth-child(even) {
-    background-color: #f5e0ff;
+    background-color: #FFD3F0;
 }
 
 /* YEAR SECTIONS */
 .year-section {
     font-family: var(--body-font); /* Bootstrap's Helvetica would otherwise override the site font */
     margin-bottom: 15px;
-    border: 1px solid #ddd;
+    border: 1px solid #FFD3F0;
     border-radius: 4px;
     height: fit-content
 }
@@ -767,7 +767,7 @@ tbody tr:nth-child(even) {
     cursor: pointer;
     user-select: none;
     font-weight: 700;
-    color: var(--white-color);
+    color: #FFFFFF;
     font-size: 18px;
     border: none;
     width: 100%;
@@ -867,7 +867,7 @@ tbody tr:nth-child(even) {
 
 /* FOOTER */
 .footer {
-    color: var(--white-color);
+    color: #FFFFFF;
     padding: 2rem 0;
     margin-top: 3rem;
     width: 100%;
@@ -930,7 +930,7 @@ tbody tr:nth-child(even) {
 }
 
 .footer-section a {
-    color: var(--white-color);
+    color: #FFFFFF;
     text-decoration: none;
     transition: color 0.3s;
 }
@@ -993,7 +993,7 @@ tbody tr:nth-child(even) {
 }
 
 .footer-bottom p {
-    color: var(--white-color);
+    color: #FFFFFF;
     margin: 0.5rem 0;
 }
 
@@ -1009,7 +1009,7 @@ tbody tr:nth-child(even) {
 .orchidist-gallery {
     margin: 40px auto;
     padding: 30px 20px;
-    background: linear-gradient(135deg, #f8f9fa 0, #e9ecef 100%);
+    background: linear-gradient(135deg, #FFD3F0 0, #FFD3F0 100%);
     border-radius: 15px;
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
 }
@@ -1059,7 +1059,7 @@ tbody tr:nth-child(even) {
 }
 
 .orchidist-card {
-    background: #fff;
+    background: #FFD3F0;
     border-radius: 12px;
     overflow: hidden;
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
@@ -1077,7 +1077,7 @@ tbody tr:nth-child(even) {
 .orchidist-photo {
     width: 100%;
     height: 180px;
-    background: linear-gradient(45deg, #ddd, #f0f0f0);
+    background: linear-gradient(45deg, #FFD3F0, #FFD3F0);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -1158,7 +1158,7 @@ tbody tr:nth-child(even) {
 
 .time-line h2 {
     background-color: var(--main-color);
-    color: var(--white-color);
+    color: #FFFFFF;
     padding: 12px 20px;
     margin: 30px 0 15px;
     font-size: 24px;
@@ -1180,7 +1180,7 @@ tbody tr:nth-child(even) {
 .time-line>ul>li {
     margin-bottom: 20px;
     padding-bottom: 15px;
-    border-bottom: 1px solid #eee;
+    border-bottom: 1px solid #FFD3F0;
     position: relative;
 }
 
@@ -1234,7 +1234,7 @@ tbody tr:nth-child(even) {
 
 .month-container {
     margin: 0;
-    border: 1px solid #ddd;
+    border: 1px solid #FFD3F0;
     border-radius: 8px;
     overflow: hidden;
     background-color: hsla(275, 91%, 13%, 1);
@@ -1250,7 +1250,7 @@ tbody tr:nth-child(even) {
 
 .month {
     background-color: var(--main-color);
-    color: #fff;
+    color: #FFFFFF;
     padding: 12px;
     text-align: center;
     font-weight: 700;
@@ -1278,7 +1278,7 @@ tbody tr:nth-child(even) {
 .cal-event {
     padding: 10px;
     margin-bottom: 10px;
-    background-color: #ffdbfb;
+    background-color: #FFD3F0;
     border-left: 4px solid var(--main-color-light);
     border-radius: 4px;
 }
@@ -1305,7 +1305,7 @@ tbody tr:nth-child(even) {
 }
 
 .intro {
-    background-color: #f8f9fa;
+    background-color: #FFD3F0;
     padding: 15px;
     border-left: 4px solid var(--main-color);
     font-size: 16px;
@@ -1333,4 +1333,24 @@ tbody tr:nth-child(even) {
     .placeholder-note {
         font-size: 18px;
     }
+}
+
+/* Body links: site purple (#341A73) instead of Bootstrap's default blue.
+   The body prefix outranks Bootstrap's own "a" rule, which loads later. */
+main a {
+    color: #341A73;
+    text-decoration: underline;
+}
+
+body a {
+    color: #341A73;
+}
+
+body a:hover {
+    color: #1E0E4A;
+    text-decoration: underline;
+}
+
+main a:hover {
+    color: #1E0E4A;
 }
