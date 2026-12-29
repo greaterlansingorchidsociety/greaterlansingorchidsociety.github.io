@@ -1479,3 +1479,26 @@ body h2,
 body h3 {
     font-family: var(--display-font);
 }
+
+/* Body text: 20px Arial on every page and screen width.
+   "html body" outranks Bootstrap's body rule (14px Helvetica Neue), which loads later. */
+html body {
+    font-family: var(--body-font);
+    font-size: 18px;
+}
+
+/* Headings: 20px, set with the same "body" prefix so Bootstrap's and page rules can't override them */
+html body h1,
+html body h2,
+html body h3,
+html body .year-header h2,
+html body .news-page h1,
+html body .center-div h1,
+html body .time-line h2 {
+    font-size: 20px !important;
+}
+
+/* Year headings (newsletter, history and growing pages): 18px */
+html body .year-header h2 {
+    font-size: 18px !important;
+}
